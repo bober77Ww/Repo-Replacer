@@ -1,0 +1,8 @@
+/build/
+/cmake-build-*/
+/.vscode/
+/.idea/
+/.vs/
+*.exe
+*.o
+*.obj
