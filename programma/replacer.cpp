@@ -53,7 +53,7 @@ std::string replace_repositories(const std::string& cmake_text, const std::map<s
                 throw std::runtime_error("После GIT_REPOSITORY указана пустая ссылка");
             }
             
-            auto rule = rules.find(old_url);
+            std::map<std::string,std::string>::const_iterator rule = rules.find(old_url);
             if (rule == rules.end()) {
                 throw std::runtime_error("Не найдена замена для ссылки: " + old_url);
             }
