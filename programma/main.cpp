@@ -10,8 +10,8 @@ int main() {
     
     try {
         std::string text = read_file("examples/rules.txt");
-        std::string cmake_text = read_file("examples/CMakeLists.txt"); // хз зач, там будет весь текст из смейк
-        std::map<std::string, std::string> rules = parse_rules(text); // здесь словарь ключ - значение
+        std::string cmake_text = read_file("examples/CMakeLists.txt");
+        std::map<std::string, std::string> rules = parse_rules(text);
         std::string result = replace_repositories(cmake_text, rules);
 
         std::ofstream output("examples/result.cmake");
