@@ -12,7 +12,7 @@
 ```powershell
 g++ -std=c++17 programma/main.cpp programma/read.cpp programma/replacer.cpp -o sec4_replace.exe
 .\sec4_replace.exe
-Get-Content examples/result.cmake
+cat examples/result.cmake
 ```
 
 Пути заданы в `programma/main.cpp`. При успешном запуске программа молча
